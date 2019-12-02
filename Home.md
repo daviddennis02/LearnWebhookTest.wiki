@@ -1,0 +1,4 @@
+Welcome to the LearnWebhookTest wiki!
+
+On this path, I will like to create a webhook for a Gallum event, connect it to an
+Azure function App that has a Webhook + API Trigger.
